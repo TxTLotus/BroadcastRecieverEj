@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BroadcastRecieverEj</string>
+    <string name="titulo_broadcast">Broadcast Dinamico</string>
+    <string name="estado_broadcast_dinamico">Broadcast Dinamico Modo Avion</string>
+</resources>
